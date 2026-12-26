@@ -1,7 +1,5 @@
 # Tetris remaster by AsyaStudio
-Remaster of classic windows tetris for PC/Android. You can also play in browser here:
-https://asyasonka.github.io/TetrisEleFunRus/
-
+Remaster of classic windows tetris for PC/Android.
 Features:
 
 -Russian language.
@@ -24,4 +22,7 @@ or join my community on vk: vk.com/asya_studio_vk
 PC version(*rar) download: https://github.com/AsyaSonka/TetrisEleFunPC/blob/main/TetrisEFEnv16.rar
 
 Android version(*apk) download : https://github.com/AsyaSonka/TetrisEleFunPC/blob/main/TetrisEFEnv16.rar
- 
+
+  You can also play in browser here:
+https://asyasonka.github.io/TetrisEleFunRus/
+
