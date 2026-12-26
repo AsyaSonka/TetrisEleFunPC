@@ -11,12 +11,12 @@ Features:
 -Artificial intelligence may play along with you or instead on you.
 
 Installation:
-PC:
-Download archive file,then extract files with RAR-achive to any folder and start exe-file. Enjoy!
-Android:
-Download *apk file, then install on your device, and you've done.
+
+(PC):Download archive file,then extract files with RAR-achive to any folder and start exe-file. Enjoy!
+(Android):Download *apk file, then install on your device, and you've done.
 
 Feedback:
+
 feel free to relate me on any bugs or imperfections of game on my 
 e-mail: komsomolsk-on-amur@internet.ru 
 or join my community on vk: vk.com/asya_studio_vk
