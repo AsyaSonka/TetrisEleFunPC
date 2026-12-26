@@ -18,7 +18,7 @@ feel free to relate me on any bugs or imperfections of game on my
 e-mail: komsomolsk-on-amur@internet.ru 
 or join my community on vk: vk.com/asya_studio_vk
 
-PC version: https://github.com/AsyaSonka/TetrisEleFunPC/blob/main/TetrisEFEnv16.rar
+PC version(*rar) download: https://github.com/AsyaSonka/TetrisEleFunPC/blob/main/TetrisEFEnv16.rar
 
-Android version: https://github.com/AsyaSonka/TetrisEleFunPC/blob/main/TetrisEFEnv16.rar
+Android version(*apk) download : https://github.com/AsyaSonka/TetrisEleFunPC/blob/main/TetrisEFEnv16.rar
  
