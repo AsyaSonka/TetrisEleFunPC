@@ -1,5 +1,6 @@
-# TetrisEFEnPC
-Remaster of classic tetris and play on your PC. 
+# Tetris remaster by AsyaStudio
+Remaster of classic windows tetris for PC/Android. You can also play in browser here:
+https://asyasonka.github.io/TetrisEleFunRus/
 
 Features:
 -Russian language.
