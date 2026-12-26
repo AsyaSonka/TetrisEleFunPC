@@ -3,8 +3,11 @@ Remaster of classic windows tetris for PC/Android. You can also play in browser 
 https://asyasonka.github.io/TetrisEleFunRus/
 
 Features:
+
 -Russian language.
+
 -Add your own backgrounds simply put in in TetrisEFEn16/TetrisEFEn_Data/StreamingAssets and then in game open options and change background.
+
 -Artificial intelligence may play along with you or instead on you.
 
 Installation:
